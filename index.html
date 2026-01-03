@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio | Muhammad Ridhwan</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top glass-nav">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#home">MyPortfolio</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#media">Media</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="container hero-box">
+    <img src="iwan2.jpeg" class="profile-img" />
+    <h1>Muhammad Ridhwan</h1>
+    <p>
+      Mahasiswa Sistem Informasi Semester 1<br>
+      Suka belajar hal baru & menciptakan karya digital
+    </p>
+    <a href="#portfolio" class="btn btn-primary">Lihat Karya</a>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="section">
+  <div class="container">
+    <h2 class="section-title">Portfolio</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card-portfolio">
+          <img src="uwanfllor1.jpeg">
+          <h5>Project 1</h5>
+          <p>Website Hitung Usia</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-portfolio">
+          <img src="uwanfllor2.jpeg">
+          <h5>Project 2</h5>
+          <p>Mockup Web News</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-portfolio">
+          <img src="uwanfllor3.jpeg">
+          <h5>Project 3</h5>
+          <p>Website Total Belanja</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEDIA -->
+<section id="media" class="section bg-dark text-white">
+  <div class="container">
+    <h2 class="section-title">Media</h2>
+    <div class="row g-4 text-center">
+
+      <!-- GAMBAR -->
+      <div class="col-md-3">
+        <div class="media-box">
+          <h5>📷 Gambar</h5>
+          <img src="uwanfllor5.jpeg" class="img-fluid rounded">
+        </div>
+      </div>
+
+      <!-- AUDIO -->
+      <div class="col-md-3">
+        <div class="media-box">
+          <h5>🎧 Audio</h5>
+          <audio controls class="w-100">
+            <source src="uwanfllor8.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+      </div>
+
+      <!-- VIDEO -->
+      <div class="col-md-3">
+        <div class="media-box">
+          <h5>🎥 Video</h5>
+          <video controls class="w-100 rounded">
+            <source src="iwan3.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+
+      <!-- DOKUMEN -->
+      <div class="col-md-3">
+        <div class="media-box">
+          <h5>📄 Dokumen</h5>
+          <a href="agama.pdf" target="_blank" class="d-block text-white">📄 Sertifikat 1</a>
+          <a href="SI.pdf" target="_blank" class="d-block text-white">📄 Sertifikat 2</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="container">
+    <h2 class="section-title">Skills</h2>
+    <div class="row text-center">
+      <div class="col-md-3 skill">HTML</div>
+      <div class="col-md-3 skill">CSS</div>
+      <div class="col-md-3 skill">Bootstrap</div>
+      <div class="col-md-3 skill">JavaScript</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <div class="container">
+    <h2 class="section-title text-white">Contact</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Nama">
+      <input type="email" placeholder="Email">
+      <textarea placeholder="Pesan"></textarea>
+      <button>Kirim</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Muhammad Ridhwan</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

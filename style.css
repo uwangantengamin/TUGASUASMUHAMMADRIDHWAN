@@ -1,0 +1,110 @@
+* {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f5f7fb;
+}
+
+.glass-nav {
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg,#667eea,#764ba2);
+  color: white;
+}
+
+.hero-box {
+  text-align: center;
+}
+
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 5px solid white;
+  margin-bottom: 20px;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+.card-portfolio {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  transition: 0.3s;
+}
+
+.card-portfolio:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.card-portfolio img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.media-box {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.media-box img,
+.media-box video {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.skill {
+  background: #667eea;
+  color: white;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.contact {
+  background: #111;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+.contact-form button {
+  background: #667eea;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border-radius: 8px;
+  border: none;
+}
+
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
